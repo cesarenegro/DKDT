@@ -1,0 +1,47 @@
+<Window x:Class="DesktopDate.Views.WidgetWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight"
+        Topmost="False"
+        ShowActivated="False">
+    <Border Background="{Binding PanelBrush}"
+            BorderBrush="{Binding EditOutlineBrush}"
+            BorderThickness="{Binding EditOutlineThickness}"
+            CornerRadius="{Binding PanelCornerRadius}"
+            Padding="{Binding ContentPadding}"
+            Opacity="{Binding WidgetOpacity}">
+        <StackPanel>
+            <TextBlock Text="{Binding DayText}"
+                       Visibility="{Binding DayVisibility}"
+                       FontFamily="{Binding FontFamilyName}"
+                       FontSize="{Binding DayFontSize}"
+                       FontWeight="{Binding FontWeight}"
+                       Foreground="{Binding ForegroundBrush}"
+                       TextAlignment="{Binding TextAlignment}"
+                       Effect="{Binding ShadowEffect}"
+                       Margin="{Binding DayMargin}" />
+            <TextBlock Text="{Binding DateText}"
+                       Visibility="{Binding DateVisibility}"
+                       FontFamily="{Binding FontFamilyName}"
+                       FontSize="{Binding DateFontSize}"
+                       FontWeight="{Binding FontWeight}"
+                       Foreground="{Binding ForegroundBrush}"
+                       TextAlignment="{Binding TextAlignment}"
+                       Effect="{Binding ShadowEffect}"
+                       Margin="{Binding DateMargin}" />
+            <TextBlock Text="{Binding TimeText}"
+                       Visibility="{Binding TimeVisibility}"
+                       FontFamily="{Binding FontFamilyName}"
+                       FontSize="{Binding TimeFontSize}"
+                       FontWeight="{Binding FontWeight}"
+                       Foreground="{Binding ForegroundBrush}"
+                       TextAlignment="{Binding TextAlignment}"
+                       Effect="{Binding ShadowEffect}" />
+        </StackPanel>
+    </Border>
+</Window>
