@@ -25,14 +25,12 @@ public partial class SettingsWindow : Window
     private void Save_Click(object sender, RoutedEventArgs e)
     {
         SaveRequested?.Invoke(this, _viewModel.BuildSettings());
-        DialogResult = true;
         Close();
     }
 
     private void Cancel_Click(object sender, RoutedEventArgs e)
     {
         CancelRestoreRequested?.Invoke(this, _originalSettings.Clone());
-        DialogResult = false;
         Close();
     }
 

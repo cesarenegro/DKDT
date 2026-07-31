@@ -21,6 +21,7 @@ SolidCompression=yes
 WizardStyle=modern
 UninstallDisplayIcon={app}\{#MyAppExeName}
 ArchitecturesInstallIn64BitMode=x64compatible
+SetupIconFile=..\src\DesktopDate\Resources\DesktopDate.ico
 
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"

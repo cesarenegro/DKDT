@@ -10,6 +10,11 @@
     <AssemblyName>DesktopDate</AssemblyName>
     <RootNamespace>DesktopDate</RootNamespace>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationIcon>Resources\DesktopDate.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\DesktopDate.ico" />
+  </ItemGroup>
 
 </Project>

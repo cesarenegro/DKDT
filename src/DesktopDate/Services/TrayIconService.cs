@@ -44,7 +44,7 @@ public sealed class TrayIconService : IDisposable
         _notifyIcon = new NotifyIcon
         {
             Text = "DesktopDate",
-            Icon = SystemIcons.Application,
+            Icon = LoadApplicationIcon(),
             Visible = true,
             ContextMenuStrip = menu,
         };
@@ -75,5 +75,22 @@ public sealed class TrayIconService : IDisposable
     {
         _notifyIcon.Visible = false;
         _notifyIcon.Dispose();
+    }
+
+    private static Icon LoadApplicationIcon()
+    {
+        try
+        {
+            var executablePath = Environment.ProcessPath;
+            if (!string.IsNullOrWhiteSpace(executablePath))
+            {
+                return Icon.ExtractAssociatedIcon(executablePath) ?? SystemIcons.Application;
+            }
+        }
+        catch
+        {
+        }
+
+        return SystemIcons.Application;
     }
 }
